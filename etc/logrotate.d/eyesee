@@ -5,6 +5,7 @@
   compress
   delaycompress
   notifempty
+  create 644 eyesee adm
 # if you use the daemon to capture images, then enable the following lines.
 # otherwise eyesee will continue to append to files that have been rotated.
 #  sharedscripts
